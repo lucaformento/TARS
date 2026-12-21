@@ -1,7 +1,8 @@
 # Memory v2 plan: model-judged notes and check-ins
 
-Status: **revision 4, approved for implementation after the memory
-branch is installed and live-checked; nothing built.** Implements Luca's
+Status: **built and merged on October 5, 2026.** Fixes from the October 10
+live test are in and await a short retest. This is the plan as approved
+(revision 4). It implements Luca's
 October 2 design decisions: model-judged notes (1B), no blocked topics
 except secrets, and ask-when-relevant review (3B)
 with at most one check-in per day. Revisions 2–4 answer three October 2

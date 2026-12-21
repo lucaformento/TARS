@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620" role="img" aria-labelledby="title desc">
   <title id="title">TARS size: next to Luca, and three views at the same scale</title>
-  <desc id="desc">Left: a 5 foot 8 person beside TARS, which stands about 26 cm tall and reaches mid-shin. Right: a 3/4 view, a front view 28.5 cm wide and 26 cm tall, and a 6.5 cm deep side view next to a 12 cm soda can. Sizes are measured from the TARS-AI V3 print files at 100% scale.</desc>
+  <desc id="desc">Left: a 5 foot 8 person beside TARS, which stands 38.1 cm tall and reaches just below the knee. Right: a 3/4 view, a front view 37.1 cm wide and 38.1 cm tall, and an 11.4 cm deep side view next to a 12 cm soda can. Sizes are measured from the 3D design.</desc>
   <rect width="1280" height="620" rx="12" fill="#080909"/>
   <path d="M36 20H1244L1260 36V584L1244 600H36L20 584V36Z" fill="none" stroke="#302a20"/>
   <g font-family="Arial, Helvetica, sans-serif">
     <text x="60" y="62" fill="#dbb66e" font-size="24">Next to Luca, 5'8" (173 cm)</text>
-    <text x="700" y="62" fill="#dbb66e" font-size="24">Size: TARS-AI V3 design at 100% scale</text>
+    <text x="700" y="62" fill="#dbb66e" font-size="24">Size: the 15-inch design</text>
     <line x1="660" y1="90" x2="660" y2="560" stroke="#302a20"/>
 
     <line x1="110" y1="540" x2="640" y2="540" stroke="#5d4b2e" stroke-width="1.5"/>
@@ -32,100 +32,94 @@
       <ellipse cx="222" cy="405" rx="15" ry="5"/>
       <ellipse cx="258" cy="405" rx="15" ry="5"/>
     </g>
-    <line x1="306" y1="472.4" x2="412" y2="472.4" stroke="#a7884e" stroke-width="1.5" stroke-dasharray="6 5"/>
-    <g fill="#2b2b29" stroke="#8c8a83" stroke-width="1">
-      <rect x="420" y="472.4" width="20.54" height="67.6"/>
-      <rect x="442.04" y="472.4" width="32.24" height="67.6"/>
-      <rect x="475.78" y="472.4" width="20.54" height="67.6"/>
-    </g>
-    <rect x="449.76" y="479.4" width="16.8" height="28.1" rx="1" fill="#0b3b31"/>
-    <text x="512" y="452" fill="#dbb66e" font-size="20">TARS</text>
-    <text x="512" y="478" fill="#d7c49f" font-size="18">26 cm tall</text>
-    <text x="512" y="502" fill="#d7c49f" font-size="18">to mid-shin</text>
-
+    <line x1="306" y1="440.94" x2="412" y2="440.94" stroke="#a7884e" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <rect x="420.0" y="441.72" width="26.91" height="98.28" fill="#232324" stroke="#8c8a83" stroke-width="1"/>
+    <rect x="447.95" y="440.94" width="40.56" height="99.06" fill="#232324" stroke="#8c8a83" stroke-width="1"/>
+    <rect x="489.55" y="441.72" width="26.91" height="98.28" fill="#232324" stroke="#8c8a83" stroke-width="1"/>
+    <rect x="452.5" y="452.64" width="31.46" height="19.76" rx="1" fill="#0b3b31"/>
+    <line x1="420.0" y1="521.28" x2="446.91" y2="521.28" stroke="#d9a72e" stroke-width="0.8"/>
+    <line x1="420.0" y1="459.66" x2="446.91" y2="459.66" stroke="#d9a72e" stroke-width="0.8"/>
+    <line x1="489.55" y1="521.28" x2="516.46" y2="521.28" stroke="#d9a72e" stroke-width="0.8"/>
+    <line x1="489.55" y1="459.66" x2="516.46" y2="459.66" stroke="#d9a72e" stroke-width="0.8"/>
+    <line x1="452.11" y1="497.62" x2="484.35" y2="497.62" stroke="#d9a72e" stroke-width="0.8"/>
+    <line x1="452.11" y1="483.32" x2="484.35" y2="483.32" stroke="#d9a72e" stroke-width="0.8"/>
+    <circle cx="468.23" cy="447.44" r="2.34" fill="#0c0c0c" stroke="#8c8a83" stroke-width="1"/>
+    <text x="532" y="452" fill="#dbb66e" font-size="20">TARS</text>
+    <text x="532" y="478" fill="#d7c49f" font-size="18">38 cm tall</text>
+    <text x="532" y="502" fill="#d7c49f" font-size="18">just below</text>
+    <text x="532" y="526" fill="#d7c49f" font-size="18">the knee</text>
     <g font-weight="bold" font-size="40" fill="#dbb66e">
-      <text x="700" y="150">26 cm</text>
-      <text x="880" y="150">28.5 cm</text>
-      <text x="1075" y="150">6.5 cm</text>
+    <text x="700" y="150">38.1 cm</text>
+    <text x="890" y="150">37.1 cm</text>
+    <text x="1080" y="150">11.4 cm</text>
     </g>
     <g font-size="18" fill="#d7c49f">
-      <text x="700" y="180">tall · 10 in</text>
-      <text x="880" y="180">wide · 11.2 in</text>
-      <text x="1075" y="180">deep · 2.6 in</text>
+    <text x="700" y="180">tall · 15 in</text>
+    <text x="890" y="180">wide · 14.6 in</text>
+    <text x="1080" y="180">deep · 4.5 in</text>
     </g>
     <g font-size="16" fill="#8c8a83">
-      <text x="700" y="236">Measured from the TARS-AI V3 print files, not a finished build;</text>
-      <text x="700" y="260">expect up to about 1 cm of difference once assembled.</text>
+    <text x="700" y="236">Measured from the 3D design, not a finished build.</text>
+    <text x="700" y="260">The design can still change before it is printed.</text>
     </g>
-
     <g font-size="16" fill="#d7c49f" text-anchor="middle">
-      <text x="787.5" y="388">3/4 view</text>
-      <text x="1026.4" y="388">Front</text>
-      <text x="1167" y="388">Side + soda can</text>
+    <text x="787" y="350">3/4 view</text>
+    <text x="1018.2" y="350">Front</text>
+    <text x="1172" y="350">Side + soda can</text>
     </g>
     <line x1="690" y1="540" x2="1240" y2="540" stroke="#5d4b2e" stroke-width="1.5"/>
-
-    <g fill="#4a4945" stroke="#8c8a83" stroke-width="1">
-      <polygon points="712,420.4 748.34,420.4 766.71,407.54 730.37,407.54"/>
-      <polygon points="749.84,420.4 806.88,420.4 825.25,407.54 768.21,407.54"/>
-      <polygon points="808.38,420.4 844.72,420.4 863.09,407.54 826.75,407.54"/>
-    </g>
-    <polygon points="844.72,420.4 863.09,407.54 863.09,527.14 844.72,540" fill="#1c1c1b" stroke="#8c8a83" stroke-width="1"/>
-    <g fill="#2b2b29" stroke="#8c8a83" stroke-width="1">
-      <rect x="712" y="420.4" width="36.34" height="119.6"/>
-      <rect x="749.84" y="420.4" width="57.04" height="119.6"/>
-      <rect x="808.38" y="420.4" width="36.34" height="119.6"/>
-    </g>
-    <g stroke="#6b6a65" stroke-width="1">
-      <line x1="712" y1="461.3" x2="748.34" y2="461.3"/>
-      <line x1="808.38" y1="461.3" x2="844.72" y2="461.3"/>
-      <line x1="844.72" y1="461.3" x2="863.09" y2="448.44"/>
-      <line x1="749.84" y1="494.1" x2="806.88" y2="494.1"/>
-    </g>
-    <rect x="763.46" y="428.4" width="29.8" height="49.7" rx="1.5" fill="#0b3b31"/>
-    <g fill="#5DCAA5">
-      <rect x="768.5" y="437" width="18" height="2.5" rx="1"/>
-      <rect x="768.5" y="444" width="12" height="2.5" rx="1"/>
-      <rect x="768.5" y="451" width="15" height="2.5" rx="1"/>
-    </g>
-
-    <g fill="#2b2b29" stroke="#8c8a83" stroke-width="1">
-      <rect x="960" y="420.4" width="36.34" height="119.6"/>
-      <rect x="997.84" y="420.4" width="57.04" height="119.6"/>
-      <rect x="1056.38" y="420.4" width="36.34" height="119.6"/>
-    </g>
-    <g stroke="#6b6a65" stroke-width="1">
-      <line x1="960" y1="461.3" x2="996.34" y2="461.3"/>
-      <line x1="1056.38" y1="461.3" x2="1092.72" y2="461.3"/>
-      <line x1="997.84" y1="494.1" x2="1054.88" y2="494.1"/>
-    </g>
-    <rect x="1011.46" y="428.4" width="29.8" height="49.7" rx="1.5" fill="#0b3b31"/>
-    <g fill="#5DCAA5">
-      <rect x="1016.5" y="437" width="18" height="2.5" rx="1"/>
-      <rect x="1016.5" y="444" width="12" height="2.5" rx="1"/>
-      <rect x="1016.5" y="451" width="15" height="2.5" rx="1"/>
-    </g>
+    <polygon points="700.0,388.8 741.4,388.8 767.4,370.8 726.0,370.8" fill="#4a4945" stroke="#8c8a83" stroke-width="1"/>
+    <polygon points="743.0,387.6 805.4,387.6 831.4,369.6 769.0,369.6" fill="#4a4945" stroke="#8c8a83" stroke-width="1"/>
+    <polygon points="807.0,388.8 848.4,388.8 874.4,370.8 833.0,370.8" fill="#4a4945" stroke="#8c8a83" stroke-width="1"/>
+    <polygon points="848.4,388.8 874.4,370.8 874.4,522 848.4,540" fill="#171718" stroke="#8c8a83" stroke-width="1"/>
+    <line x1="848.4" y1="511.2" x2="874.4" y2="493.2" stroke="#d9a72e" stroke-width="1.4"/>
+    <line x1="848.4" y1="416.4" x2="874.4" y2="398.4" stroke="#d9a72e" stroke-width="1.4"/>
+    <rect x="700.0" y="388.8" width="41.4" height="151.2" fill="#232324" stroke="#8c8a83" stroke-width="1"/>
+    <rect x="743.0" y="387.6" width="62.4" height="152.4" fill="#232324" stroke="#8c8a83" stroke-width="1"/>
+    <rect x="807.0" y="388.8" width="41.4" height="151.2" fill="#232324" stroke="#8c8a83" stroke-width="1"/>
+    <rect x="750.0" y="405.6" width="48.4" height="30.4" rx="1" fill="#0b3b31"/>
+    <line x1="700.0" y1="511.2" x2="741.4" y2="511.2" stroke="#d9a72e" stroke-width="1.4"/>
+    <line x1="700.0" y1="416.4" x2="741.4" y2="416.4" stroke="#d9a72e" stroke-width="1.4"/>
+    <line x1="807.0" y1="511.2" x2="848.4" y2="511.2" stroke="#d9a72e" stroke-width="1.4"/>
+    <line x1="807.0" y1="416.4" x2="848.4" y2="416.4" stroke="#d9a72e" stroke-width="1.4"/>
+    <line x1="749.4" y1="474.8" x2="799.0" y2="474.8" stroke="#d9a72e" stroke-width="1.4"/>
+    <line x1="749.4" y1="452.8" x2="799.0" y2="452.8" stroke="#d9a72e" stroke-width="1.4"/>
+    <circle cx="774.2" cy="397.6" r="3.6" fill="#0c0c0c" stroke="#8c8a83" stroke-width="1"/>
+    <text x="774.2" y="468.8" fill="#d9a72e" font-size="13" font-weight="bold" text-anchor="middle">TARS</text>
+    <rect x="944.0" y="388.8" width="41.4" height="151.2" fill="#232324" stroke="#8c8a83" stroke-width="1"/>
+    <rect x="987.0" y="387.6" width="62.4" height="152.4" fill="#232324" stroke="#8c8a83" stroke-width="1"/>
+    <rect x="1051.0" y="388.8" width="41.4" height="151.2" fill="#232324" stroke="#8c8a83" stroke-width="1"/>
+    <rect x="994.0" y="405.6" width="48.4" height="30.4" rx="1" fill="#0b3b31"/>
+    <line x1="944.0" y1="511.2" x2="985.4" y2="511.2" stroke="#d9a72e" stroke-width="1.4"/>
+    <line x1="944.0" y1="416.4" x2="985.4" y2="416.4" stroke="#d9a72e" stroke-width="1.4"/>
+    <line x1="1051.0" y1="511.2" x2="1092.4" y2="511.2" stroke="#d9a72e" stroke-width="1.4"/>
+    <line x1="1051.0" y1="416.4" x2="1092.4" y2="416.4" stroke="#d9a72e" stroke-width="1.4"/>
+    <line x1="993.4" y1="474.8" x2="1043.0" y2="474.8" stroke="#d9a72e" stroke-width="1.4"/>
+    <line x1="993.4" y1="452.8" x2="1043.0" y2="452.8" stroke="#d9a72e" stroke-width="1.4"/>
+    <circle cx="1018.2" cy="397.6" r="3.6" fill="#0c0c0c" stroke="#8c8a83" stroke-width="1"/>
+    <text x="1018.2" y="468.8" fill="#d9a72e" font-size="13" font-weight="bold" text-anchor="middle">TARS</text>
+    <rect x="1118.0" y="388.8" width="45.6" height="151.2" fill="#1c1c1d" stroke="#8c8a83" stroke-width="1"/>
+    <line x1="1118.0" y1="511.2" x2="1163.6" y2="511.2" stroke="#d9a72e" stroke-width="1.4"/>
+    <line x1="1118.0" y1="416.4" x2="1163.6" y2="416.4" stroke="#d9a72e" stroke-width="1.4"/>
+    <circle cx="1140.8" cy="463.8" r="10.8" fill="none" stroke="#d9a72e" stroke-width="1.4"/>
     <g stroke="#a7884e" stroke-width="1.5">
-      <line x1="946" y1="420.4" x2="946" y2="540"/>
-      <line x1="940" y1="420.4" x2="952" y2="420.4"/>
-      <line x1="940" y1="540" x2="952" y2="540"/>
-      <line x1="960" y1="556" x2="1092.72" y2="556"/>
-      <line x1="960" y1="550" x2="960" y2="562"/>
-      <line x1="1092.72" y1="550" x2="1092.72" y2="562"/>
-      <line x1="1112" y1="556" x2="1141.9" y2="556"/>
-      <line x1="1112" y1="550" x2="1112" y2="562"/>
-      <line x1="1141.9" y1="550" x2="1141.9" y2="562"/>
+    <line x1="932" y1="387.6" x2="932" y2="540"/>
+    <line x1="926" y1="387.6" x2="938" y2="387.6"/>
+    <line x1="926" y1="540" x2="938" y2="540"/>
+    <line x1="944" y1="556" x2="1092.4" y2="556"/>
+    <line x1="944" y1="550" x2="944" y2="562"/>
+    <line x1="1092.4" y1="550" x2="1092.4" y2="562"/>
+    <line x1="1118" y1="556" x2="1163.6" y2="556"/>
+    <line x1="1118" y1="550" x2="1118" y2="562"/>
+    <line x1="1163.6" y1="550" x2="1163.6" y2="562"/>
     </g>
-    <g font-size="16" fill="#d7c49f">
-      <text x="934" y="486" text-anchor="end">26 cm</text>
-      <text x="1026.36" y="582" text-anchor="middle">28.5 cm</text>
-      <text x="1127" y="582" text-anchor="middle">6.5 cm</text>
-      <text x="1207" y="582" text-anchor="middle">soda can</text>
+    <g font-size="16" fill="#d7c49f" text-anchor="middle">
+    <text x="932" y="378">38.1 cm</text>
+    <text x="1018.2" y="582">37.1 cm</text>
+    <text x="1140.8" y="582">11.4 cm</text>
+    <text x="1211" y="582">soda can</text>
     </g>
-
-    <rect x="1112" y="420.4" width="29.9" height="119.6" fill="#2b2b29" stroke="#8c8a83" stroke-width="1"/>
-    <line x1="1112" y1="461.3" x2="1141.9" y2="461.3" stroke="#6b6a65" stroke-width="1"/>
-    <rect x="1192" y="483.88" width="30.36" height="56.12" rx="3" fill="#c0533a"/>
-    <ellipse cx="1207.18" cy="484.5" rx="15.18" ry="3.6" fill="#e3a08a"/>
+    <rect x="1197.80" y="491.20" width="26.40" height="48.80" rx="3" fill="#c0533a"/>
+    <ellipse cx="1211" cy="491.80" rx="13.20" ry="3.2" fill="#e3a08a"/>
   </g>
 </svg>
