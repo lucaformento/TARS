@@ -224,8 +224,8 @@ synthesis from ~2.1 s to 0.05 s for a short line
 
 The body is a new 15-inch (381 mm) design. A fixed center body holds the screen,
 camera, computer and battery. Two identical side slabs act as both arms and legs:
-each one turns on a shoulder axle and rides on its own lift, so TARS can step
-forward, step back and turn.
+each one turns on a shoulder axle and rides on its own lift. The mechanism is
+designed for forward steps, backward steps, and turns.
 
 <p align="center">
   <img src="docs/assets/tars-body.png" alt="Render of the 15-inch TARS design in black with gold lines, a screen and a camera" width="49%">
