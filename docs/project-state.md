@@ -16,7 +16,9 @@ This section wins wherever the September 30 record below disagrees with it.
 - **Tests:** 257 offline tests. Fixes from the October 10 live test still need a
   short retest on the Pi.
 - **Body:** walking is now a goal. The 15-inch design has a fixed center body and
-  two turning, lifting sides on four bus servos. It isn't built.
+  two turning, lifting sides on four bus servos. It isn't built. The simulated
+  walk stayed up in 150 of 150 runs. Shoulder torque peaked at 46% of the motor's
+  rating walking and 148% turning on carpet, so a one-motor bench test comes first.
 
 **Next:** retest the October fixes, finish printer calibration, test one motor on
 carpet and hard floor, design the battery protection, then buy the rest.

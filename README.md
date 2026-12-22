@@ -232,9 +232,11 @@ designed for forward steps, backward steps, and turns.
   <img src="docs/assets/tars-body-inside.png" alt="Render with the front plates off, showing the screen, the shoulder and lift motors, the battery and the circuit boards" width="49%">
 </p>
 
-**Status:** designed, not built. These are renders of the 3D model. Walking has
-only been tried in simulation, and motor strength is the biggest open question.
-One motor gets tested on carpet and hard floor before the other three are bought.
+**Status:** designed, not built. These are renders of the 3D model. In simulation
+it walks and turns without falling, but turning on carpet peaks at about 1.5 times
+the shoulder motor's rated torque. That makes motor strength the biggest open
+question, so one motor gets tested on carpet and hard floor before the other three
+are bought.
 
 <p align="center">
   <img src="docs/assets/tars-size.svg" alt="TARS beside a 5 foot 8 person, reaching just below the knee, with 3/4, front and side views: 38.1 cm tall, 37.1 cm wide and 11.4 cm deep" width="100%">
