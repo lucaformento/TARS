@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="620" viewBox="0 0 1280 620" role="img" aria-labelledby="title desc">
   <title id="title">TARS size: next to Luca, and three views at the same scale</title>
-  <desc id="desc">Left: a 5 foot 8 person beside TARS, which stands 38.1 cm tall and reaches just below the knee. Right: a 3/4 view, a front view 37.1 cm wide and 38.1 cm tall, and an 11.4 cm deep side view next to a 12 cm soda can. Sizes are measured from the 3D design.</desc>
+  <desc id="desc">Left: a 5 foot 8 person beside TARS, whose body is 38.1 cm tall without the handle and reaches just below the knee. Right: a 3/4 view, a front view 37.1 cm wide and 38.1 cm tall without the handle, and an 11.4 cm deep side view next to a 12 cm soda can. Sizes are measured from the 3D design.</desc>
   <rect width="1280" height="620" rx="12" fill="#080909"/>
   <path d="M36 20H1244L1260 36V584L1244 600H36L20 584V36Z" fill="none" stroke="#302a20"/>
   <g font-family="Arial, Helvetica, sans-serif">
@@ -45,7 +45,7 @@
     <line x1="452.11" y1="483.32" x2="484.35" y2="483.32" stroke="#d9a72e" stroke-width="0.8"/>
     <circle cx="468.23" cy="447.44" r="2.34" fill="#0c0c0c" stroke="#8c8a83" stroke-width="1"/>
     <text x="532" y="452" fill="#dbb66e" font-size="20">TARS</text>
-    <text x="532" y="478" fill="#d7c49f" font-size="18">38 cm tall</text>
+    <text x="532" y="478" fill="#d7c49f" font-size="18">38 cm body</text>
     <text x="532" y="502" fill="#d7c49f" font-size="18">just below</text>
     <text x="532" y="526" fill="#d7c49f" font-size="18">the knee</text>
     <g font-weight="bold" font-size="40" fill="#dbb66e">
@@ -55,6 +55,7 @@
     </g>
     <g font-size="18" fill="#d7c49f">
     <text x="700" y="180">tall · 15 in</text>
+    <text x="700" y="204">without handle</text>
     <text x="890" y="180">wide · 14.6 in</text>
     <text x="1080" y="180">deep · 4.5 in</text>
     </g>

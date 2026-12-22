@@ -1,6 +1,6 @@
 # Project state
 
-Last updated: December 21, 2026.
+Last updated: December 22, 2026.
 
 ## Update since September 30
 
@@ -16,9 +16,15 @@ This section wins wherever the September 30 record below disagrees with it.
 - **Tests:** 257 offline tests. Fixes from the October 10 live test still need a
   short retest on the Pi.
 - **Body:** walking is now a goal. The 15-inch design has a fixed center body and
-  two turning, lifting sides on four bus servos. It isn't built. The simulated
-  walk stayed up in 150 of 150 runs. Shoulder torque peaked at 46% of the motor's
-  rating walking and 148% turning on carpet, so a one-motor bench test comes first.
+  two turning, lifting sides on four bus servos. It is modeled, not built. A guard
+  over the lifts, a fuse beside the battery plug (15 A, provisional) and a square-bar
+  handle were added on December 22. The handle and guard still need physical tests.
+  Those parts moved the balance point back slightly and simulated turns tipped over,
+  so the center body now lifts only 1.5 mm to turn. In simulation, with small random
+  errors, the latest version finished 130 turns and 80 walks without a fall. The guard
+  bent too far under a simulated finger push, so two more screws now hold its middle.
+  Across the simulations, shoulder torque peaked at 138% of the motor's rating walking
+  on carpet and 168% turning, so a supported one-motor bench test comes first.
 
 **Next:** retest the October fixes, finish printer calibration, test one motor on
 carpet and hard floor, design the battery protection, then buy the rest.
