@@ -1,6 +1,35 @@
 # Project state
 
-Last updated: September 30, 2026.
+Last updated: December 22, 2026.
+
+## Update since September 30
+
+This section wins wherever the September 30 record below disagrees with it.
+
+- **Speech recognition:** `tiny.en` at beam 1 is the default since October 5. It
+  matched `base` on the same 11 clips at about half the decode time.
+- **Voice:** TARS-B1, a synthetic voice made with ElevenLabs Voice Design, not a
+  clone. It replaced Roger on October 5. Piper stays as the local fallback.
+- **Memory v2:** model-judged notes, daily check-ins and the secret guard are in.
+- **Conversation:** TARS answers anything for 30 seconds after a reply, then only
+  sentences with his name. Personality commands accept natural wording.
+- **Tests:** 257 offline tests. Fixes from the October 10 live test still need a
+  short retest on the Pi.
+- **Body:** walking is now a goal. The 15-inch design has a fixed center body and
+  two turning, lifting sides on four bus servos. It is modeled, not built. A guard
+  over the lifts, a fuse beside the battery plug (15 A, provisional) and a square-bar
+  handle were added on December 22. The handle and guard still need physical tests.
+  Those parts moved the balance point back slightly and simulated turns tipped over,
+  so the center body now lifts only 1.5 mm to turn. In simulation, with small random
+  errors, the latest version finished 130 turns and 80 walks without a fall. The guard
+  bent too far under a simulated finger push, so two more screws now hold its middle.
+  Across the simulations, shoulder torque peaked at 138% of the motor's rating walking
+  on carpet and 168% turning, so a supported one-motor bench test comes first.
+
+**Next:** retest the October fixes, finish printer calibration, test one motor on
+carpet and hard floor, design the battery protection, then buy the rest.
+
+## September 30 record
 
 This file is the canonical record for decisions, known problems, parked work,
 and the next practical actions. Update it in the same commit whenever a test or
@@ -166,7 +195,7 @@ See [lookahead acceptance](lookahead-acceptance-20260927.md) and the
 - Walking remains a stretch goal. Body work should begin with fit checks and a
   supported single-servo test before committing to the full power system.
 
-## Next practical actions
+## Next practical actions (September 30, replaced by the update above)
 
 1. Keep the optional `tiny.en` speech-recognition comparison separate; no switch
    from `base` is established. Exercise memory naturally during normal use and
