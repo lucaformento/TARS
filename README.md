@@ -9,8 +9,8 @@ on a Raspberry Pi 5. Wake-word detection and speech recognition run on the
 device; response generation streams from the Anthropic API; speech is
 synthesized sentence-by-sentence through ElevenLabs (or local Piper) with
 one-sentence lookahead. The robot has application-owned personality state and a
-persistent, user-correctable memory. The articulated, 3D-printed body is the next
-phase ([body plan](#body-next-phase)).
+persistent, user-correctable memory. The articulated, 3D-printed body is
+designed, and its first parts are being printed ([body plan](#body-next-phase)).
 
 **Status:** working voice prototype, validated live on the Pi. The memory and
 conversation-flow features went through a 25-turn live check; the fixes it
@@ -222,38 +222,72 @@ synthesis from ~2.1 s to 0.05 s for a short line
 
 ## Body (next phase)
 
-The body follows the open-source [TARS-AI Community V3](https://github.com/TARS-AI-Community/TARS-AI/wiki/V3)
-design at 100% scale: three slabs, a torso holding the 5-inch screen between two
-walking legs, printed in PETG with TPU foot pads.
+The body is a new 15-inch (381 mm) design, measured without the top handle. A fixed
+center body holds the screen, camera, computer and battery. Two identical side slabs
+act as both arms and legs: each one turns on a shoulder axle and rides on its own
+lift. The mechanism is designed for forward steps, backward steps, and turns. The
+model also has a square-bar handle on top and a slotted guard between the back cover
+and the lifts. Both still need physical tests.
 
 <p align="center">
-  <img src="docs/assets/tars-size.svg" alt="TARS beside a 5 foot 8 person, reaching mid-shin, with 3/4, front and side views: about 26 cm tall, 28.5 cm wide and 6.5 cm deep" width="100%">
+  <img src="docs/assets/tars-body.png" alt="Render of the 15-inch TARS design in white with gold lines, a black handle, a screen and a camera" width="49%">
+  <img src="docs/assets/tars-body-inside.png" alt="Render with the front plates off, showing the screen, the shoulder and lift motors, the battery and the circuit boards" width="49%">
 </p>
 
-The sizes come from measuring the V3 print files at a
-[pinned revision](https://github.com/TARS-AI-Community/TARS-AI/tree/7593f8c8b63c35e3c07cc98665970fe55cee2c23/3d%20Printer%20Files),
-not from a finished build: the torso frame is 259 mm tall and 124 mm wide, each
-leg 79 mm wide, and every slab 65 mm deep. The files store parts rotated 45° for
-the print bed, so each part was rotated back to its smallest footprint before
-measuring. Expect up to about 1 cm of difference once assembled.
+**Status:** the first six inside parts went to the printer on December 29, 2026. The
+rest is still a 3D model. The pictures are renders of it, and every result below comes
+from simulation. The design is still under review, so have someone qualified check it
+before building from it.
+
+**Walking.** Adding the guard and a fuse moved the balance point back slightly, and TARS
+then tipped over in 20 of 110 simulated turns on a hard floor. Lifting the body less
+while turning brought that to 0 in 130. The walk was also slow, one small step every 4
+seconds, and speeding it up tipped TARS over. So the walk was redone: the body now stays
+just off the floor and rolls over its feet, with longer swings.
+
+| In simulation | First walk | Current walk |
+| :--- | :--- | :--- |
+| Hard floor, forward | 9 mm/s | 49 mm/s |
+| Carpet, forward | 9 mm/s | 44 mm/s |
+| Half turn | 24 s | 8 s |
+
+With small random errors in every run and up to 200 g of extra weight, the current
+version finished 140 walks and 66 turns without a fall.
+
+**Guard.** A simulated 50 N finger push bent the first guard 1.5 to 2.7 mm, and the lifts
+pass only 1.3 mm away. It now has six screws instead of two, and the estimated bend next
+to the lifts is about 0.2 mm.
+
+**Motor strength** is the biggest open question. The faster walk asks for more: in short
+spikes, shoulder torque reached 2.75 times the motor's rating walking on carpet and 2.57
+times turning, close to its stall limit. So one motor gets tested on a supported rig
+before the other three are bought. Floor clearance under load and real carpet still need
+checking too.
+
+<p align="center">
+  <img src="docs/assets/tars-size.svg" alt="TARS beside a 5 foot 8 person, reaching just below the knee, with 3/4, front and side views: 38.1 cm tall without the handle, 37.1 cm wide and 11.4 cm deep" width="100%">
+</p>
 
 | Part | Plan |
 | :--- | :--- |
-| Printer | Bambu Lab A1; its 256 mm bed fits every standard V3 part at 100% scale |
-| Structure | PETG Basic, chosen over Bambu's discontinued PETG HF for strength across layers (39 vs 23 MPa in Bambu's data sheets); TPU 95A foot pads |
-| Face | Waveshare 5-inch DSI LCD, 800 × 480, mounted upright in the torso |
-| Motion | Four MG996R servos for the legs (arms add two MG996R and four MG90S) on a PCA9685 I²C driver |
-| Power | 3S 2200 mAh LiPo feeding separate 6 V servo and 5 V Pi rails, with an INA260 battery monitor. A regulator cannot negotiate USB-PD, so the Pi 5 needs Raspberry Pi's `PSU_MAX_CURRENT=5000` setting, applied only after a load test |
-| On/off | One push button: press to power on; the Pi shuts down cleanly, then cuts its own power through a latching switch. A physical motor kill works independently of voice |
+| Printer | Bambu Lab P1S, 0.4 mm nozzle, Textured PEI plate |
+| Structure | PETG, calibrated on the printer first: white outside, black inside, and gold lines printed level into the parts; TPU 95A soles proposed |
+| Face | Waveshare 5-inch DSI LCD, 800 × 480, landscape, with a camera above it |
+| Motion | Four Feetech ST-3215-C018 bus servos: a shoulder and a lift for each side, on 8 mm axles with two bearings per shoulder |
+| Sensing | Distance sensor, motion sensor and a limit switch at each end of both lifts |
+| Power | 3S 5 Ah battery, removed for charging. Planned: separate motor and computer branches, a main fuse beside the battery plug (15 A, provisional), a current monitor, and a supercapacitor backup so the Pi can shut down cleanly. Battery protection and the motor power board are not designed yet |
+| Motor switch | A hardware motor cutoff that works without voice or software is planned. The cutoff and access through the back cover are still under review |
 
-The power system stays on hold until the servos' real current draw is measured
-on the bench. Motion will go through a bounded movement API with calibrated
-joint limits, so the language model never drives a servo directly.
+Motion will go through a bounded movement API with fixed joint limits, so the
+language model never drives a servo directly. The movement code is being planned
+against a simulated four-motor robot, with its safety tests written first.
 
-Based on the mechanical puppet designs by Christopher Nolan, Nathan Crowley, and
-the production team who originally brought TARS to life; miniaturized CAD by
-Charlie Diaz, with additional modifications by the TARS-AI Community (CC BY-NC
-4.0). The sizing sketch is an original drawing from those measurements.
+The look and proportions follow the open-source
+[TARS-AI Community V3](https://github.com/TARS-AI-Community/TARS-AI/wiki/V3)
+design. Based on the mechanical puppet designs by Christopher Nolan, Nathan
+Crowley, and the production team who originally brought TARS to life;
+miniaturized CAD by Charlie Diaz, with additional modifications by the TARS-AI
+Community (CC BY-NC 4.0). The size sketch and renders are original.
 
 ## Repository layout
 
@@ -264,6 +298,8 @@ Charlie Diaz, with additional modifications by the TARS-AI Community (CC BY-NC
 | [`cloud_speech.py`](cloud_speech.py) | ElevenLabs client: bounded PCM download, playback, cancellation; voice list/audition/configure CLI |
 | [`brain.py`](brain.py) | Request construction, streaming, history consistency, model selection |
 | [`memory.py`](memory.py) | Memory store, command parsing, inference, bounded retrieval |
+| [`memory_notes.py`](memory_notes.py) | Model-judged memory notes, daily check-ins, and the secret guard |
+| [`sentences.py`](sentences.py) | Sentence splitting shared by playback and the reply filter |
 | [`personality.py`](personality.py) | Pure prompt building and dial/preset command parsing |
 | [`tars.py`](tars.py) | Terminal front end for the same brain |
 | [`tests/`](tests) | 257 offline tests with fake devices, network, and models |
@@ -336,21 +372,31 @@ python -m unittest discover -s tests
 
 ## Roadmap
 
+Done:
+
 - [x] Wake word, follow-up loop, and streamed sentence speech
 - [x] Name-aware conversation flow and forgiving personality commands
 - [x] One-sentence lookahead with zero-gap transitions
 - [x] Persistent memory with confirmed/inferred provenance
 - [x] Turn-level failure recovery, verified under a live network outage
 - [x] Same-clip speech-recognition benchmark; `tiny.en` at beam 1 adopted
-- [ ] First-response latency: endpoint tuning, Flash TTS for sentence one
 - [x] Designed TARS-style voice, tuned by ear on the Pi speaker
-- [ ] Optional "machine body" output filter
 - [x] Model-judged memory notes with daily check-ins
+- [x] 15-inch body designed in 3D, with a parts list taken from the model
+- [x] Faster walk and turn worked out in simulation
+- [x] Black PETG calibrated on the printer
+
+Next:
+
+- [ ] First-response latency: endpoint tuning, Flash TTS for sentence one
+- [ ] Optional "machine body" output filter
 - [ ] Continuous capture with echo control for barge-in
-- [x] Body sizing measured from the V3 print files; parts list checked for compatibility
-- [ ] First fit and calibration prints (printer arriving in November)
+- [ ] First inside parts printed and test-fitted (on the printer since December 29)
+- [ ] White and gold PETG calibration, then the small fit pieces
+- [ ] Movement software with joint limits and safety stops
+- [ ] One-motor test on carpet and hard floor
 - [ ] Articulated, 3D-printed body with servo control
-- [ ] Battery power with one-button on/off
+- [ ] Battery power with protection and a clean shutdown
 
 ---
 

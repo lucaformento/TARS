@@ -1,6 +1,41 @@
 # Project state
 
-Last updated: September 30, 2026.
+Last updated: December 29, 2026.
+
+## Update since September 30
+
+This section wins wherever the September 30 record below disagrees with it.
+
+- **Speech recognition:** `tiny.en` at beam 1 is the default since October 5. It
+  matched `base` on the same 11 clips at about half the decode time.
+- **Voice:** TARS-B1, a synthetic voice made with ElevenLabs Voice Design, not a
+  clone. It replaced Roger on October 5. Piper stays as the local fallback.
+- **Memory v2:** model-judged notes, daily check-ins and the secret guard are in.
+- **Conversation:** TARS answers anything for 30 seconds after a reply, then only
+  sentences with his name. Personality commands accept natural wording.
+- **Tests:** 257 offline tests. Fixes from the October 10 live test still need a
+  short retest on the Pi.
+- **Model:** a switch from Claude Sonnet 4.6 to Claude Haiku 5.5 is written and passed
+  261 offline tests. It isn't installed on the Pi or published here yet.
+- **Body:** walking is now a goal. The 15-inch design has a fixed center body and
+  two turning, lifting sides on four bus servos: white outside, black inside, with gold
+  lines. The first six inside parts went to the printer on December 29. The rest is
+  still a 3D model.
+- **Walking, in simulation:** the walk was redone on December 22 and is about five times
+  faster (49 mm/s on a hard floor, 44 on carpet, a half turn in 8 seconds). It finished
+  140 walks and 66 turns without a fall, with small random errors and up to 200 g extra.
+  Short spikes in shoulder torque reached 275% of the motor's rating walking on carpet
+  and 257% turning, so a supported one-motor bench test comes first.
+- **Guard and handle:** the guard over the lifts now has six screws. It, the square-bar
+  handle and the 15 A fuse (provisional) still need physical tests.
+- **Movement software:** planned against a simulated four-motor robot, with safety tests
+  written first. No movement code is published yet.
+
+**Next:** test-fit the first parts, calibrate white and gold PETG, install the model
+switch and retest the October fixes, test one motor on carpet and hard floor, design the
+battery protection, then buy the rest.
+
+## September 30 record
 
 This file is the canonical record for decisions, known problems, parked work,
 and the next practical actions. Update it in the same commit whenever a test or
@@ -166,7 +201,7 @@ See [lookahead acceptance](lookahead-acceptance-20260927.md) and the
 - Walking remains a stretch goal. Body work should begin with fit checks and a
   supported single-servo test before committing to the full power system.
 
-## Next practical actions
+## Next practical actions (September 30, replaced by the update above)
 
 1. Keep the optional `tiny.en` speech-recognition comparison separate; no switch
    from `base` is established. Exercise memory naturally during normal use and
