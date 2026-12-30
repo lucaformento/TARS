@@ -1,6 +1,6 @@
 # Project state
 
-Last updated: December 22, 2026.
+Last updated: December 29, 2026.
 
 ## Update since September 30
 
@@ -15,19 +15,25 @@ This section wins wherever the September 30 record below disagrees with it.
   sentences with his name. Personality commands accept natural wording.
 - **Tests:** 257 offline tests. Fixes from the October 10 live test still need a
   short retest on the Pi.
+- **Model:** a switch from Claude Sonnet 4.6 to Claude Haiku 5.5 is written and passed
+  261 offline tests. It isn't installed on the Pi or published here yet.
 - **Body:** walking is now a goal. The 15-inch design has a fixed center body and
-  two turning, lifting sides on four bus servos. It is modeled, not built. A guard
-  over the lifts, a fuse beside the battery plug (15 A, provisional) and a square-bar
-  handle were added on December 22. The handle and guard still need physical tests.
-  Those parts moved the balance point back slightly and simulated turns tipped over,
-  so the center body now lifts only 1.5 mm to turn. In simulation, with small random
-  errors, the latest version finished 130 turns and 80 walks without a fall. The guard
-  bent too far under a simulated finger push, so two more screws now hold its middle.
-  Across the simulations, shoulder torque peaked at 138% of the motor's rating walking
-  on carpet and 168% turning, so a supported one-motor bench test comes first.
+  two turning, lifting sides on four bus servos: white outside, black inside, with gold
+  lines. The first six inside parts went to the printer on December 29. The rest is
+  still a 3D model.
+- **Walking, in simulation:** the walk was redone on December 22 and is about five times
+  faster (49 mm/s on a hard floor, 44 on carpet, a half turn in 8 seconds). It finished
+  140 walks and 66 turns without a fall, with small random errors and up to 200 g extra.
+  Short spikes in shoulder torque reached 275% of the motor's rating walking on carpet
+  and 257% turning, so a supported one-motor bench test comes first.
+- **Guard and handle:** the guard over the lifts now has six screws. It, the square-bar
+  handle and the 15 A fuse (provisional) still need physical tests.
+- **Movement software:** planned against a simulated four-motor robot, with safety tests
+  written first. No movement code is published yet.
 
-**Next:** retest the October fixes, finish printer calibration, test one motor on
-carpet and hard floor, design the battery protection, then buy the rest.
+**Next:** test-fit the first parts, calibrate white and gold PETG, install the model
+switch and retest the October fixes, test one motor on carpet and hard floor, design the
+battery protection, then buy the rest.
 
 ## September 30 record
 
